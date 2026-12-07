@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-11-30T03:35:01.273Z",
- "servers": 77946,
- "withGithub": 48890,
- "uniqueRepos": 36178,
- "reposFound": 31840,
- "remotes": 53047,
- "packages": 29254,
+ "generatedAt": "2026-12-07T03:33:17.303Z",
+ "servers": 84562,
+ "withGithub": 52460,
+ "uniqueRepos": 38900,
+ "reposFound": 34436,
+ "remotes": 58839,
+ "packages": 30751,
  "verdicts": {
-  "proven": 1078,
-  "active": 4252,
-  "risky": 22782,
-  "weak": 45246,
-  "early": 4588
+  "proven": 1118,
+  "active": 4482,
+  "risky": 24482,
+  "weak": 49226,
+  "early": 5254
  },
  "firstSeenByMonth": {
-  "2026-11": 34429,
-  "2026-07": 3432,
-  "2026-09": 9409,
-  "2026-04": 1524,
-  "2026-10": 15886,
-  "2026-08": 5564,
-  "2026-03": 1415,
-  "2026-02": 820,
-  "2026-05": 1959,
-  "2026-06": 2309,
-  "2025-10": 217,
-  "2025-09": 341,
-  "2026-01": 279,
-  "2025-11": 135,
-  "2025-12": 192,
-  "2025-07": 1,
-  "2024-01": 1,
+  "2026-11": 30493,
+  "2026-07": 3356,
+  "2026-09": 9255,
+  "2026-04": 1504,
+  "2026-10": 15463,
+  "2026-08": 5493,
+  "2026-12": 11446,
+  "2026-03": 1395,
+  "2026-02": 806,
+  "2026-05": 1931,
+  "2026-06": 2275,
+  "2025-10": 205,
+  "2025-09": 331,
+  "2026-01": 265,
+  "2025-11": 129,
+  "2025-12": 183,
+  "2025-03": 6,
   "2023-05": 1,
-  "2025-04": 3,
-  "2025-03": 7,
-  "2025-01": 1,
-  "2023-04": 1,
-  "2024-08": 2,
-  "2023-06": 1,
   "2018-11": 1,
   "2025-08": 1,
-  "2024-11": 3,
+  "2025-04": 3,
+  "2024-11": 2,
   "2024-05": 2,
+  "2024-08": 2,
   "2025-06": 1,
+  "2024-01": 1,
   "2022-08": 2,
+  "2023-02": 1,
+  "2025-07": 1,
   "2021-11": 1,
   "2014-05": 1,
   "2024-12": 1,
   "2025-02": 1,
   "2024-10": 1,
+  "2023-06": 1,
   "2020-08": 1,
   "2021-03": 1
  },
  "bulkPublishers": [
   {
    "ns": "io.github.mrfentmen",
-   "servers": 4295
+   "servers": 4383
   },
   {
    "ns": "io.github.sadri-dridi",
@@ -63,27 +63,27 @@
   },
   {
    "ns": "io.github.pipeworx-io",
-   "servers": 1936
+   "servers": 2144
   },
   {
    "ns": "io.usefulapi",
-   "servers": 1560
+   "servers": 1902
   },
   {
    "ns": "io.github.mcp-dir",
    "servers": 1120
   },
   {
+   "ns": "io.github.theluckystrike",
+   "servers": 873
+  },
+  {
    "ns": "io.github.CloudCorpRecords",
-   "servers": 607
+   "servers": 651
   },
   {
    "ns": "dev.cotlet",
-   "servers": 493
-  },
-  {
-   "ns": "io.github.theluckystrike",
-   "servers": 433
+   "servers": 491
   },
   {
    "ns": "io.github.Evozim",
@@ -98,12 +98,16 @@
    "servers": 213
   },
   {
+   "ns": "com.a2awire",
+   "servers": 210
+  },
+  {
    "ns": "com.mambabuilt",
-   "servers": 180
+   "servers": 200
   },
   {
    "ns": "io.github.cyanheads",
-   "servers": 160
+   "servers": 177
   },
   {
    "ns": "io.github.jmshinhwa",
@@ -122,10 +126,6 @@
    "servers": 143
   },
   {
-   "ns": "com.a2awire",
-   "servers": 138
-  },
-  {
    "ns": "com.textforagents",
    "servers": 135
   },
@@ -139,22 +139,22 @@
   },
   {
    "ns": "com.eliteaiempire",
-   "servers": 118
+   "servers": 121
   },
   {
    "ns": "io.github.Nero-Engine",
-   "servers": 108
+   "servers": 121
   },
   {
    "ns": "io.github.Servosity",
    "servers": 108
   },
   {
-   "ns": "io.github.Br0ski777",
-   "servers": 101
+   "ns": "io.github.GeminiGeorge22",
+   "servers": 102
   },
   {
-   "ns": "io.github.GeminiGeorge22",
+   "ns": "io.github.Br0ski777",
    "servers": 101
   },
   {
@@ -171,9 +171,9 @@
   },
   {
    "ns": "io.github.WYRE-AI",
-   "servers": 90
+   "servers": 91
   }
  ],
- "indexBytesGz": 9189975,
+ "indexBytesGz": 9980431,
  "indexUrl": "https://github.com/kiddongwook/star-board/releases/download/mcp-index/mcp-index.json.gz"
 }

@@ -1,43 +1,43 @@
 {
- "generatedAt": "2026-12-07T03:33:17.303Z",
- "servers": 84562,
- "withGithub": 52460,
- "uniqueRepos": 38900,
- "reposFound": 34436,
- "remotes": 58839,
- "packages": 30751,
+ "generatedAt": "2026-12-14T10:51:32.529Z",
+ "servers": 92103,
+ "withGithub": 56163,
+ "uniqueRepos": 41851,
+ "reposFound": 36704,
+ "remotes": 65153,
+ "packages": 32502,
  "verdicts": {
-  "proven": 1118,
-  "active": 4482,
-  "risky": 24482,
-  "weak": 49226,
-  "early": 5254
+  "proven": 1209,
+  "active": 4723,
+  "risky": 26032,
+  "weak": 54110,
+  "early": 6029
  },
  "firstSeenByMonth": {
-  "2026-11": 30493,
-  "2026-07": 3356,
-  "2026-09": 9255,
-  "2026-04": 1504,
-  "2026-10": 15463,
-  "2026-08": 5493,
-  "2026-12": 11446,
-  "2026-03": 1395,
-  "2026-02": 806,
-  "2026-05": 1931,
-  "2026-06": 2275,
-  "2025-10": 205,
-  "2025-09": 331,
-  "2026-01": 265,
+  "2026-12": 21672,
+  "2026-07": 3319,
+  "2026-11": 28385,
+  "2026-09": 9126,
+  "2026-04": 1489,
+  "2026-10": 15158,
+  "2026-08": 5440,
+  "2026-03": 1390,
+  "2026-02": 800,
+  "2026-05": 1914,
+  "2026-06": 2266,
+  "2025-10": 206,
+  "2025-09": 328,
+  "2026-01": 266,
   "2025-11": 129,
   "2025-12": 183,
   "2025-03": 6,
-  "2023-05": 1,
-  "2018-11": 1,
   "2025-08": 1,
   "2025-04": 3,
   "2024-11": 2,
   "2024-05": 2,
+  "2023-05": 1,
   "2024-08": 2,
+  "2018-11": 1,
   "2025-06": 1,
   "2024-01": 1,
   "2022-08": 2,
@@ -63,27 +63,27 @@
   },
   {
    "ns": "io.github.pipeworx-io",
-   "servers": 2144
+   "servers": 2223
   },
   {
    "ns": "io.usefulapi",
-   "servers": 1902
+   "servers": 2050
   },
   {
    "ns": "io.github.mcp-dir",
    "servers": 1120
   },
   {
+   "ns": "io.github.CloudCorpRecords",
+   "servers": 1014
+  },
+  {
    "ns": "io.github.theluckystrike",
    "servers": 873
   },
   {
-   "ns": "io.github.CloudCorpRecords",
-   "servers": 651
-  },
-  {
    "ns": "dev.cotlet",
-   "servers": 491
+   "servers": 492
   },
   {
    "ns": "io.github.Evozim",
@@ -99,6 +99,10 @@
   },
   {
    "ns": "com.a2awire",
+   "servers": 211
+  },
+  {
+   "ns": "io.github.J0401",
    "servers": 210
   },
   {
@@ -150,8 +154,16 @@
    "servers": 108
   },
   {
+   "ns": "io.github.siopenany",
+   "servers": 105
+  },
+  {
+   "ns": "app.apick",
+   "servers": 104
+  },
+  {
    "ns": "io.github.GeminiGeorge22",
-   "servers": 102
+   "servers": 103
   },
   {
    "ns": "io.github.Br0ski777",
@@ -160,20 +172,8 @@
   {
    "ns": "io.github.sepehr071",
    "servers": 96
-  },
-  {
-   "ns": "ai.getvda",
-   "servers": 95
-  },
-  {
-   "ns": "io.github.donniertf-hub",
-   "servers": 95
-  },
-  {
-   "ns": "io.github.WYRE-AI",
-   "servers": 91
   }
  ],
- "indexBytesGz": 9980431,
+ "indexBytesGz": 10857238,
  "indexUrl": "https://github.com/kiddongwook/star-board/releases/download/mcp-index/mcp-index.json.gz"
 }

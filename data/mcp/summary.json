@@ -1,49 +1,47 @@
 {
- "generatedAt": "2026-12-21T00:53:03.107Z",
- "servers": 100310,
- "withGithub": 60269,
- "uniqueRepos": 44437,
- "reposFound": 39094,
- "remotes": 72011,
- "packages": 33991,
+ "generatedAt": "2026-12-28T01:35:03.619Z",
+ "servers": 108627,
+ "withGithub": 63821,
+ "uniqueRepos": 47289,
+ "reposFound": 41756,
+ "remotes": 78887,
+ "packages": 35536,
  "verdicts": {
-  "proven": 1307,
-  "active": 5013,
-  "risky": 27974,
-  "weak": 59091,
-  "early": 6925
+  "proven": 1350,
+  "active": 5331,
+  "risky": 29270,
+  "weak": 65183,
+  "early": 7493
  },
  "firstSeenByMonth": {
-  "2026-12": 31577,
-  "2026-07": 3274,
-  "2026-11": 27238,
-  "2026-09": 9037,
-  "2026-04": 1482,
-  "2026-10": 14851,
-  "2026-08": 5383,
-  "2026-03": 1382,
-  "2026-02": 798,
-  "2026-05": 1901,
-  "2026-06": 2250,
-  "2025-10": 205,
-  "2025-09": 328,
-  "2026-01": 262,
+  "2026-12": 41740,
+  "2026-07": 3101,
+  "2026-11": 26224,
+  "2026-09": 8932,
+  "2026-04": 1468,
+  "2026-10": 14518,
+  "2026-08": 5325,
+  "2026-03": 1372,
+  "2026-02": 793,
+  "2026-05": 1806,
+  "2026-06": 2223,
+  "2025-10": 202,
+  "2025-09": 325,
+  "2026-01": 260,
   "2025-11": 127,
-  "2025-12": 181,
-  "2025-07": 2,
+  "2025-12": 179,
   "2025-03": 5,
-  "2022-02": 1,
+  "2024-05": 3,
   "2025-08": 1,
   "2025-04": 3,
   "2024-11": 2,
-  "2024-05": 2,
   "2023-05": 1,
   "2024-08": 2,
   "2018-11": 1,
   "2025-06": 2,
   "2024-01": 1,
-  "2022-08": 2,
   "2023-02": 1,
+  "2022-08": 2,
   "2021-11": 1,
   "2014-05": 1,
   "2024-12": 1,
@@ -56,7 +54,7 @@
  "bulkPublishers": [
   {
    "ns": "io.github.mrfentmen",
-   "servers": 4398
+   "servers": 4409
   },
   {
    "ns": "io.github.sadri-dridi",
@@ -64,15 +62,15 @@
   },
   {
    "ns": "io.github.pipeworx-io",
-   "servers": 2223
+   "servers": 2274
   },
   {
    "ns": "io.usefulapi",
-   "servers": 2069
+   "servers": 2082
   },
   {
    "ns": "io.github.mcp-dir",
-   "servers": 1129
+   "servers": 1130
   },
   {
    "ns": "io.github.CloudCorpRecords",
@@ -84,11 +82,11 @@
   },
   {
    "ns": "app.apick",
-   "servers": 626
+   "servers": 651
   },
   {
    "ns": "dev.cotlet",
-   "servers": 492
+   "servers": 491
   },
   {
    "ns": "io.github.Evozim",
@@ -99,16 +97,20 @@
    "servers": 354
   },
   {
-   "ns": "com.a2awire",
-   "servers": 228
+   "ns": "com.mcpstamp.www",
+   "servers": 268
   },
   {
-   "ns": "com.mcpstamp.www",
-   "servers": 225
+   "ns": "com.a2awire",
+   "servers": 235
+  },
+  {
+   "ns": "io.github.benthepythondev00",
+   "servers": 214
   },
   {
    "ns": "ai.smithery",
-   "servers": 213
+   "servers": 211
   },
   {
    "ns": "io.github.J0401",
@@ -120,7 +122,15 @@
   },
   {
    "ns": "io.github.cyanheads",
-   "servers": 177
+   "servers": 197
+  },
+  {
+   "ns": "dev.mayleaf",
+   "servers": 188
+  },
+  {
+   "ns": "app.universalmcp",
+   "servers": 164
   },
   {
    "ns": "io.github.Radarbg",
@@ -128,7 +138,11 @@
   },
   {
    "ns": "io.github.jmshinhwa",
-   "servers": 155
+   "servers": 160
+  },
+  {
+   "ns": "com.radarbg",
+   "servers": 158
   },
   {
    "ns": "org.aimlds",
@@ -144,37 +158,21 @@
   },
   {
    "ns": "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
-   "servers": 143
+   "servers": 141
   },
   {
    "ns": "com.textforagents",
    "servers": 135
   },
   {
-   "ns": "app.universalmcp",
-   "servers": 129
+   "ns": "com.unitcostlab.api",
+   "servers": 135
   },
   {
    "ns": "io.github.codespar",
    "servers": 127
-  },
-  {
-   "ns": "app.wishpool",
-   "servers": 125
-  },
-  {
-   "ns": "io.github.Nero-Engine",
-   "servers": 122
-  },
-  {
-   "ns": "com.eliteaiempire",
-   "servers": 121
-  },
-  {
-   "ns": "io.github.Servosity",
-   "servers": 108
   }
  ],
- "indexBytesGz": 11783880,
+ "indexBytesGz": 12791295,
  "indexUrl": "https://github.com/kiddongwook/star-board/releases/download/mcp-index/mcp-index.json.gz"
 }

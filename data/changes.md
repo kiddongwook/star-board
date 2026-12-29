@@ -1,82 +1,83 @@
-# Star Board 2026-12-27
+# Star Board 2026-12-29
 
-저장소 1524개 · 심층 분석 1524개 · 비교 기준 2026-12-26 · [대시보드](https://kiddongwook.github.io/star-board/)
+저장소 1529개 · 심층 분석 1529개 · 비교 기준 2026-12-27 · [대시보드](https://kiddongwook.github.io/star-board/)
 
 ## 스타 급상승 (1일)
 
-- +2.6k [fursonek/smooth](https://github.com/fursonek/smooth) ★8.5k · 검증된 인기 · 실효 66 · A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- +2.5k [anomalyco/blood](https://github.com/anomalyco/blood) ★16.0k · 검증된 인기 · 실효 69 · A stupidly fast language for building anything.
-- +1.9k [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★81.7k · 참여 대비 스타 과다 · 실효 67 · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电
-- +1.8k [stablyai/orca](https://github.com/stablyai/orca) ★216.9k · 검증된 인기 · 실효 83 · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
-- +1.8k [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) ★4.4k · 검증된 인기 · 실효 66 · A code-first film studio written in Blood
-- +1.7k [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) ★2.4k · 검증된 인기 · 실효 85 · Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenCla
-- +1.5k [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ★126.5k · 검증된 인기 · 실효 77 · Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
-- +1.5k [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ★20.9k · 검증된 인기 · 실효 80 · 📡 Your own AI-powered news radar. Generates daily briefings in English & Chines
-- +1.4k [jualatikah/rob](https://github.com/jualatikah/rob) ★2.4k · 참여 대비 스타 과다 · 실효 21
-- +1.3k [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★3.2k · 검증된 인기 · 실효 68 · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P
-- +1.3k [Ray-lea/Argus](https://github.com/Ray-lea/Argus) ★39.8k · 검증된 인기 · 실효 71 · 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI K
-- +1.2k [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) ★54.9k · 검증된 인기 · 실효 86 · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
-- +1.1k [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) ★13.8k · 검증된 인기 · 실효 77 · Reverse engineer any website into a typed API client. Works with Claude Code, Co
-- +1.0k [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) ★1.6k · 참여 대비 스타 과다 · 실효 20 · Lossless Scaling is a versatile application for resizing images and videos witho
-- +990 [morluto/rea](https://github.com/morluto/rea) ★512.6k · 검증된 인기 · 실효 97 · Reverse engineer anything, Reimagine everything. RE anything from app behavior d
+- +4.1k [anomalyco/blood](https://github.com/anomalyco/blood) ★20.1k · 검증된 인기 · 실효 69 · A stupidly fast language for building anything.
+- +3.2k [stablyai/orca](https://github.com/stablyai/orca) ★220.1k · 검증된 인기 · 실효 83 · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
+- +2.2k [fursonek/smooth](https://github.com/fursonek/smooth) ★10.7k · 검증된 인기 · 실효 73 · A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- +2.2k [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ★128.7k · 검증된 인기 · 실효 77 · Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
+- +2.0k [Ray-lea/Argus](https://github.com/Ray-lea/Argus) ★41.9k · 검증된 인기 · 실효 71 · 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI K
+- +2.0k [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ★10.8k · 검증된 인기 · 실효 71 · Agent skills that turn a request into 2D game art: characters, moves, maps, and 
+- +1.9k [HeyPuter/everything](https://github.com/HeyPuter/everything) ★16.1k · 검증된 인기 · 실효 59 · We're rebuilding and open-sourcing the world’s software from scratch.
+- +1.8k [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ★22.7k · 검증된 인기 · 실효 83 · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+- +1.7k [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★83.4k · 참여 대비 스타 과다 · 실효 67 · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电
+- +1.6k [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) ★2.5k · 검증된 인기 · 실효 56 · 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+- +1.5k [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) ★14.0k · 검증된 인기 · 실효 67 · f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and
+- +1.5k [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) ★56.5k · 검증된 인기 · 실효 87 · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
+- +1.5k [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) ★5.9k · 검증된 인기 · 실효 70 · A code-first film studio written in Blood
+- +1.5k [morluto/rea](https://github.com/morluto/rea) ★514.1k · 검증된 인기 · 실효 97 · Reverse engineer anything, Reimagine everything. RE anything from app behavior d
+- +1.5k [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ★115.6k · 검증된 인기 · 실효 85 · The best way to control Claude Code, Codex and more from any computer or phone
 
 ## 신규 진입
 
-- [commaai/openpilot](https://github.com/commaai/openpilot) ★66.9k · 검증된 인기 · 실효 91 · openpilot is an operating system for robotics. Currently, it upgrades the driver
-- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ★52.7k · 학습/문서형 · 실효 81 · 🚀 Awesome list of open source applications for macOS. https://serhii-londar.git
-- [TanStack/query](https://github.com/TanStack/query) ★50.9k · 검증된 인기 · 실효 95 · 🤖 Powerful asynchronous state management, server-state utilities and data fetch
-- [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) ★43.5k · 검증된 인기 · 실효 89 · DeepSpeed is a deep learning optimization library that makes distributed trainin
-- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ★42.0k · 검증된 인기 · 실효 88 · Hundreds of models & providers. One command to find what runs on your hardware.
-- [pingcap/tidb](https://github.com/pingcap/tidb) ★40.9k · 검증된 인기 · 실효 97 · TiDB is built for agentic workloads that grow unpredictably, with ACID guarantee
-- [servo/servo](https://github.com/servo/servo) ★39.2k · 검증된 인기 · 실효 90 · Servo aims to empower developers with a lightweight, high-performance alternativ
-- [preactjs/preact](https://github.com/preactjs/preact) ★39.1k · 검증된 인기 · 실효 93 · ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM
-- [restic/restic](https://github.com/restic/restic) ★38.3k · 검증된 인기 · 실효 84 · Fast, secure, efficient backup program
-- [fastify/fastify](https://github.com/fastify/fastify) ★37.6k · 검증된 인기 · 실효 92 · Fast and low overhead web framework, for Node.js
-- [pnpm/pnpm](https://github.com/pnpm/pnpm) ★37.4k · 검증된 인기 · 실효 93 · Fast, disk space efficient package manager
-- [typeorm/typeorm](https://github.com/typeorm/typeorm) ★36.7k · 검증된 인기 · 실효 92 · TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, S
-- [garrytan/gbrain](https://github.com/garrytan/gbrain) ★34.9k · 검증된 인기 · 실효 89 · Garry's Opinionated OpenClaw/Hermes Agent Brain
-- [netbirdio/netbird](https://github.com/netbirdio/netbird) ★32.3k · 검증된 인기 · 실효 85 · NetBird securely connects people, machines and AI agents across any network with
-- [influxdata/influxdb](https://github.com/influxdata/influxdb) ★31.9k · 검증된 인기 · 실효 77 · Scalable datastore for metrics, events, and real-time analytics
+- [nestjs/nest](https://github.com/nestjs/nest) ★77.5k · 검증된 인기 · 실효 98 · A progressive TypeScript framework for Node.js backends: from a small API in one
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) ★70.1k · 검증된 인기 · 실효 91 · 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints
+- [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) ★48.9k · 학습/문서형 · 실효 83 · Summer 2027 software engineering, data science, AI, quant, product management, a
+- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) ★45.5k · 검증된 인기 · 실효 62 · VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
+- [HeyPuter/puter](https://github.com/HeyPuter/puter) ★44.5k · 검증된 인기 · 실효 89 · 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
+- [openai/skills](https://github.com/openai/skills) ★30.9k · 하이프 주의 · 실효 28 · Skills Catalog for Codex
+- [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) ★30.6k · 검증된 인기 · 실효 81 ·   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP a
+- [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) ★28.7k · 학습/문서형 · 실효 47 · Learn Low Level Design (LLD) and prepare for interviews using free resources.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★28.3k · 검증된 인기 · 실효 88 · Autonomous Hacking Agent for Red Team
+- [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) ★27.9k · 검증된 인기 · 실효 96 · Emscripten: An LLVM-to-WebAssembly Compiler
+- [bazelbuild/bazel](https://github.com/bazelbuild/bazel) ★26.3k · 검증된 인기 · 실효 98 · a fast, scalable, multi-language and extensible build system
+- [navidrome/navidrome](https://github.com/navidrome/navidrome) ★25.6k · 검증된 인기 · 실효 87 · 🎧 Your Personal Streaming Service 
+- [charmbracelet/gum](https://github.com/charmbracelet/gum) ★24.8k · 성숙/유지보수 · 실효 60 · A tool for glamorous shell scripts 🎀
+- [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) ★24.3k · 검증된 인기 · 실효 74 · MagicMirror² is an open source modular smart mirror platform. With a growing lis
+- [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) ★24.3k · 학습/문서형 · 실효 43 · This repository consists of the code samples, assignments, and notes for the Jav
 
 ## 실효성 점수 상승
 
-- +13 [yetone/alma](https://github.com/yetone/alma) ★6.8k · 검증된 인기 · 실효 63 · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
-- +13 [everettjf/PocketNT](https://github.com/everettjf/PocketNT) ★1.2k · 검증된 인기 · 실효 63 · A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: n
-- +12 [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) ★91.9k · 학습/문서형 · 실효 42 · Explain complex systems using visuals and simple terms. Help you prepare for sys
-- +10 [luka0x12/Lyra](https://github.com/luka0x12/Lyra) ★2.1k · 하이프 주의 · 실효 45 · A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us
-- +9 [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★3.2k · 검증된 인기 · 실효 68 · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P
-- +9 [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) ★1.3k · 하이프 주의 · 실효 50 · 680 exercises in 3D on a male and a female body, with players for the web, iPhon
-- +6 [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) ★4.4k · 검증된 인기 · 실효 66 · A code-first film studio written in Blood
-- +5 [binarywang/WxJava](https://github.com/binarywang/WxJava) ★33.3k · 검증된 인기 · 실효 90 · 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发
-- +5 [nexu-io/opentv](https://github.com/nexu-io/opentv) ★2.7k · 검증된 인기 · 실효 75 · 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion 
+- +16 [hrvach/deskhop](https://github.com/hrvach/deskhop) ★8.0k · 검증된 인기 · 실효 58 · Fast Desktop Switching Device
+- +14 [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) ★1.1k · 하이프 주의 · 실효 49
+- +13 [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif) ★28.1k · 검증된 인기 · 실효 76 · 🎬 ScreenToGif allows you to record a selected area of your screen, edit and sav
+- +13 [erfanzar/inferrax](https://github.com/erfanzar/inferrax) ★1.0k · 검증된 인기 · 실효 57 · Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon 
+- +12 [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ★10.8k · 검증된 인기 · 실효 71 · Agent skills that turn a request into 2D game art: characters, moves, maps, and 
+- +11 [imetn/homelab-os](https://github.com/imetn/homelab-os) ★1.1k · 하이프 주의 · 실효 39 · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
+- +9 [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) ★1.1k · 검증된 인기 · 실효 56 · Efficient KV-Cache & Fast-Weight Prefill for coding and language
+- +8 [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp) ★2.6k · 검증된 인기 · 실효 69 · Magic tool for pentest from your android device!
+- +8 [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) ★1.9k · 참여 대비 스타 과다 · 실효 39 · Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex
+- +7 [fursonek/smooth](https://github.com/fursonek/smooth) ★10.7k · 검증된 인기 · 실효 73 · A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ## 실효성 점수 하락
 
-- -5 [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) ★12.2k · 검증된 인기 · 실효 84 · Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visu
-- -5 [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ★96.5k · 검증된 인기 · 실효 87 · 🙌 OpenHands: AI-Driven Development
+- -8 [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★97.4k · 검증된 인기 · 실효 88 · ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models.
+- -6 [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) ★32.4k · 성숙/유지보수 · 실효 47 · A Swiss Army knife for developers.
 
 ## 새 루키 (7일 내 생성, 스타순)
 
-- [fursonek/smooth](https://github.com/fursonek/smooth) ★8.5k · 검증된 인기 · 실효 66 · A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- [yetone/alma](https://github.com/yetone/alma) ★6.8k · 검증된 인기 · 실효 63 · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
-- [21ar/open-ui](https://github.com/21ar/open-ui) ★5.4k · 학습/문서형 · 실효 35 · A curated collection of real-world UI interactions, motion patterns, and design 
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) ★4.4k · 검증된 인기 · 실효 66 · A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★3.2k · 검증된 인기 · 실효 68 · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) ★2.9k · 학습/문서형 · 실효 19 · Compare AI image and video generators by quality, consistency and cost per resul
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) ★2.6k · 학습/문서형 · 실효 19 ·  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v
-- [jualatikah/rob](https://github.com/jualatikah/rob) ★2.4k · 참여 대비 스타 과다 · 실효 21
-- [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) ★2.0k · 학습/문서형 · 실효 28 · AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. M
-- [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) ★1.6k · 참여 대비 스타 과다 · 실효 20 · Lossless Scaling is a versatile application for resizing images and videos witho
+- [fursonek/smooth](https://github.com/fursonek/smooth) ★10.7k · 검증된 인기 · 실효 73 · A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- [yetone/alma](https://github.com/yetone/alma) ★7.7k · 검증된 인기 · 실효 63 · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) ★5.9k · 검증된 인기 · 실효 70 · A code-first film studio written in Blood
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★4.3k · 검증된 인기 · 실효 69 · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P
+- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) ★2.7k · 학습/문서형 · 실효 19 ·  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v
+- [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) ★2.5k · 검증된 인기 · 실효 56 · 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+- [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) ★2.0k · 학습/문서형 · 실효 37 · Explore nine mini apps for life in Canada, with English and Russian guides to tr
+- [rysana-os/ftlc](https://github.com/rysana-os/ftlc) ★1.9k · 하이프 주의 · 실효 39 · FTLC is a C and C++ compiler
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) ★1.7k · 검증된 인기 · 실효 67 · Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a
+- [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) ★1.5k · 하이프 주의 · 실효 52 · Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow
 
 ## 스타 조작 의심
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★81.7k · 참여 대비 스타 과다 · 실효 67 · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电
-- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) ★67.9k · 참여 대비 스타 과다 · 실효 68 · A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★83.4k · 참여 대비 스타 과다 · 실효 67 · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) ★68.1k · 참여 대비 스타 과다 · 실효 68 · A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [titanwings/distilly](https://github.com/titanwings/distilly) ★27.5k · 참여 대비 스타 과다 · 실효 46 · Distilly — Distill how they think into reusable Skills for any Agent or Bot. For
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) ★18.3k · 참여 대비 스타 과다 · 실효 65 · The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) ★14.3k · 참여 대비 스타 과다 · 실효 64 · Cinematic launch films and motion design from code, directed by your coding agen
-- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ★11.9k · 참여 대비 스타 과다 · 실효 57 · Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery w
-- [google-gemini/demolab](https://github.com/google-gemini/demolab) ★11.2k · 참여 대비 스타 과다 · 실효 41 · Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) ★8.4k · 참여 대비 스타 과다 · 실효 49 · UI motion agent, a library of 66 crafted transitions, and skills that fit your w
-- [Ikaleio/dubias](https://github.com/Ikaleio/dubias) ★8.1k · 참여 대비 스타 과다 · 실효 56 · Model fingerprint detection with a shared Web and Bun CLI reference bank
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) ★19.4k · 참여 대비 스타 과다 · 실효 65 · The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) ★15.2k · 참여 대비 스타 과다 · 실효 61 · Cinematic launch films and motion design from code, directed by your coding agen
+- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ★12.7k · 참여 대비 스타 과다 · 실효 57 · Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery w
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) ★11.7k · 참여 대비 스타 과다 · 실효 41 · Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) ★8.6k · 참여 대비 스타 과다 · 실효 47 · UI motion agent, a library of 66 crafted transitions, and skills that fit your w
+- [Ikaleio/dubias](https://github.com/Ikaleio/dubias) ★8.4k · 참여 대비 스타 과다 · 실효 56 · Model fingerprint detection with a shared Web and Bun CLI reference bank
 - [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) ★2.5k · 참여 대비 스타 과다 · 실효 19 · ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding a
